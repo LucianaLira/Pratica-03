@@ -1,0 +1,20 @@
+ano = int(input("Digite um ano: "))
+print("\n utilizando Estrutura condicional")
+if ano % 4 == 0: # Se o ano for divisível por 4, ele pode ser bissexto
+    if ano % 100 == 0: # Se for divisível por 100, precisa ser analisado
+        if ano % 400 == 0: # Se divisível também por 400, é bissexto
+            print(f"{ano} é um ano bissexto.")
+        else:
+            print(f"{ano} ano não é bissexto.")
+    else:
+        print(f"{ano} é um ano bissexto.")
+else:
+    print(f"{ano} não é ano bissexto")
+
+print("\n Utilizando and, or")
+if(ano % 4 == 0 and ano % 100 != 0) or (ano % 400 ==0):
+    print(f"O ano {ano} é bissexto.")
+else:
+    print(f"O ano{ano} não é bissexto.200")
+
+
